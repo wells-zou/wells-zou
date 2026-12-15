@@ -1,16 +1,8 @@
 <div align="center">
 
-<div align="center">
+![](https://raw.githubusercontent.com/wells-zou/wells-zou/main/header.svg)
 
-![](header.svg)
-
-</div>
-
-<div align="center" style="background:#f7f8fa; border-radius:10px; padding:18px 0;">
-
-[邮箱](mailto:your@email.com) · [Git](https://github.com/your-username) · [知乎](https://www.zhihu.com/people/your-id)
-
-</div>
+[邮箱](mailto:your@email.com) · [Git](https://github.com/wells-zou) · [知乎](https://www.zhihu.com/people/your-id)
 
 </div>
 

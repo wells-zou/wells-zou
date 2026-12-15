@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1e3c72"/>
+      <stop offset="1" stop-color="#2a5298"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Segoe UI', 'Microsoft YaHei', 'PingFang SC', 'Noto Sans SC', sans-serif; }
+    </style>
+  </defs>
+
+  <!-- blue top -->
+  <rect x="0" y="0" width="900" height="190" fill="url(#blue)"/>
+  <text class="t" x="450" y="112" text-anchor="middle" font-size="42" font-weight="700" fill="#ffffff">wells-zou · 光学系统工程师</text>
+
+  <!-- light grey bottom -->
+  <rect x="0" y="190" width="900" height="110" fill="#f2f4f7"/>
+  <text class="t" x="450" y="238" text-anchor="middle" font-size="22" fill="#333333">投影与成像 · 结构光 · 特种照明</text>
+  <text class="t" x="450" y="278" text-anchor="middle" font-size="20">
+    <tspan fill="#2563eb" text-decoration="underline">邮箱</tspan>
+    <tspan fill="#888888"> · </tspan>
+    <tspan fill="#2563eb" text-decoration="underline">Git</tspan>
+    <tspan fill="#888888"> · </tspan>
+    <tspan fill="#2563eb" text-decoration="underline">知乎</tspan>
+  </text>
+</svg>

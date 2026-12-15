@@ -1,6 +1,6 @@
 <div align="center">
 
-[![header](https://capsule-render.vercel.app/api?section=header&height=160&type=slice&color=0:1e3c72,100:2a5298&text=wells-zou%20%C2%B7%20%E5%85%89%E5%AD%A6%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88&fontSize=32&fontColor=ffffff&animation=twinkling)](#)
+[![header](https://capsule-render.vercel.app/api?type=wave&color=0:1e3c72,100:2a5298&height=160&section=header&animation=fadeIn)](#)
 
 ### wells-zou · 光学系统工程师
 投影与成像 · 结构光 · 特种照明

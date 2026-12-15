@@ -1,6 +1,6 @@
 <div align="center">
 
-[![header](https://capsule-render.vercel.app/api?section=header&height=180&type=wave&color=0:1e3c72,100:2a5298&text=wells-zou%20%C2%B7%20%E5%85%89%E5%AD%A6%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88&fontSize=34&fontColor=ffffff&desc=%E6%8A%95%E5%BD%B1%E4%B8%8E%E6%88%90%E5%83%8F%20%C2%B7%20%E7%BB%93%E6%9E%84%E5%85%89%20%C2%B7%20%E7%89%B9%E7%A7%8D%E7%85%A7%E6%98%8E&descSize=18&animation=fadeIn)](#)
+[![header](https://capsule-render.vercel.app/api?section=header&height=160&type=slice&color=0:1e3c72,100:2a5298&text=wells-zou%20%C2%B7%20%E5%85%89%E5%AD%A6%E7%B3%BB%E7%BB%9F%E5%B7%A5%E7%A8%8B%E5%B8%88&fontSize=32&fontColor=ffffff&animation=twinkling)](#)
 
 ### wells-zou · 光学系统工程师
 投影与成像 · 结构光 · 特种照明
